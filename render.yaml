@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: lavagemax-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DATABASE_URL
+        value: postgresql://postgres:maximelion2025@db.jvpyittqncloamrnjpjb.supabase.co:5432/postgres
+      - key: JWT_SECRET
+        value: lavagemax_secret_super_securise_123_@2025!
+      - key: NODE_ENV
+        value: production
